@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Real-Time Global GDP Tracker</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+    <div class="container">
+        <div class="controls">
+            <div class="search-wrapper">
+                <input type="text" id="searchInput" class="search-input" placeholder="Search for a country..." autocomplete="off">
+                <div class="search-dropdown" id="searchDropdown"></div>
+            </div>
+            
+            <div class="mode-toggle">
+                <button id="btnSingle" class="active">Single View</button>
+                <button id="btnCompare">Compare (Up to 4)</button>
+            </div>
+        </div>
+
+        <div class="hero" id="singleView">
+            <div class="hero-name" id="heroName">Loading Data...</div>
+            <div class="hero-gdp gdp-number" id="heroGdp">$0</div>
+            <div class="hero-growth" id="heroGrowth">--% Annual Growth</div>
+            
+            <div class="goal-container">
+                <div class="goal-text" id="heroTarget">2026 Target: $0</div>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="heroProgress"></div>
+                </div>
+            </div>
+
+            <div class="chart-container">
+                <canvas id="historicalChart"></canvas>
+            </div>
+        </div>
+
+        <div class="compare-grid hidden" id="compareView"></div>
+
+        <div class="leaderboard-title">Top 10 Economies</div>
+        <div class="leaderboard-list" id="leaderboard"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
