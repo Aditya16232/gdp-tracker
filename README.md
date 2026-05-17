@@ -26,6 +26,7 @@ GDP Tracker is a web application that displays real-time nominal GDP data of cou
 
 * Aditya Kumar
 * Abhay Raj
+* Akshat
 
 ---
 
