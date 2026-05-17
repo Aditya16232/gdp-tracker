@@ -13,6 +13,11 @@ GDP Tracker is a web application that displays real-time nominal GDP data of cou
 
 ---
 
+## Screenshot
+
+<img width="1896" height="906" alt="GDPTracker" src="https://github.com/user-attachments/assets/fc43fb82-5627-445d-aeb1-998c5e486d46" />
+
+
 ## Tech Stack
 
 * HTML5
